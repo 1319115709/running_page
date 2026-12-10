@@ -1,6 +1,6 @@
 {
   "provider": "intervals_icu",
-  "checked_at": "2026-12-09T08:31:09.521167+00:00",
+  "checked_at": "2026-12-10T11:59:57.591883+00:00",
   "start_date": "2026-05-25",
   "source_count": 87,
   "matched_count": 87,
@@ -17,7 +17,7 @@
   "exported_count": 913,
   "deduplicated_count": 6,
   "latest_activity": "2026-12-08T17:18:31",
-  "files_downloaded": 1,
+  "files_downloaded": 0,
   "files_supported": 87,
   "files_unavailable": 0
 }
