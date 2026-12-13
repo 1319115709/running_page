@@ -1,23 +1,23 @@
 {
   "provider": "intervals_icu",
-  "checked_at": "2026-12-12T12:56:38.856219+00:00",
+  "checked_at": "2026-12-13T10:45:21.178328+00:00",
   "start_date": "2026-05-25",
-  "source_count": 88,
-  "matched_count": 88,
+  "source_count": 89,
+  "matched_count": 89,
   "missing_count": 0,
   "by_type": {
     "Hike": 3,
     "Run": 10,
     "Swim": 4,
     "VirtualRun": 14,
-    "Walk": 19,
+    "Walk": 20,
     "WeightTraining": 34,
     "Workout": 4
   },
-  "exported_count": 914,
+  "exported_count": 915,
   "deduplicated_count": 6,
-  "latest_activity": "2026-12-11T16:26:25",
+  "latest_activity": "2026-12-12T08:33:53",
   "files_downloaded": 1,
-  "files_supported": 88,
+  "files_supported": 89,
   "files_unavailable": 0
 }
